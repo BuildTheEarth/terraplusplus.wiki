@@ -60,3 +60,6 @@ Guide
 
 ### C. Importing your dataset
 - From here on forward, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide), starting at step B. If imported correctly, you should not need to set the crs for the imported layer/s, but if didn't, set the layer crs to `EPSG:3794`.
+
+#### Need help or have a question?
+You can contact me on Discord, under `davixdevelop#3914`, or you can join us on our [BTE Development Hub](https://discord.gg/NADEYzFQ) on Discord, and ask away under the `#terraplusplus-support` channel.
