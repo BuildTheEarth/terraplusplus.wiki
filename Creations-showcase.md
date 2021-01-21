@@ -1,5 +1,3 @@
-# Creations showcase
-
 ### We love seeing people make videos, content, and creations with our mod, this is a dedicated page to those creations and showing our appreciation.
 
 Check out the mod showcase by PippenFTS, a Minecraft ethusiast who posted a Minecraft Documentary on playing Minecraft on a 1:1 scale
