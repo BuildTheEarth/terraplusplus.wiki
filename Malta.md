@@ -49,5 +49,5 @@ Guide
 - Now, depending on the size of the area, this can take quite a while. Click on the `Run Script` button (green play button)
 - After the script is finished you will get a notification from QGIS
 
-### C. Importing dem files
+### C. Importing your dataset
 - From here on forward, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide), starting at step B, but be sure to use `EPSG:23033` as the crs for the imported layer and when asked which transformation to use in the `Select Transformation` window, select the one that has an area of use: `World - N hemisphere - 12°E to 18°E, Malta - onshore` (9th one)
