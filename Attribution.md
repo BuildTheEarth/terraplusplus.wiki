@@ -1,5 +1,3 @@
-# Attribution
-
 This project uses a set of online datasets, some of which require attribution. I am not a legal expert so some of these may be done wrong. This file also provides more insight into the nature of the data sources we use.
 
 ## [OpenStreetMap](https://www.openstreetmap.org/)
