@@ -1,7 +1,3 @@
-
-
-# Server Run Instructions
-
 After completing the [Build Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Build-Instructions). Using a Forge server (can be installed through [standard Forge installer](http://files.minecraftforge.net/)), run the server once completely (enable the EULA, and generate a new world), move CubicChunks, CubicWorldGen, and the Terra 1-to-1 jar to the server's mod folder.
 
 - Inside of the server.properties file change:
@@ -22,9 +18,9 @@ level-type=EarthCubic
 level-name=world
 ```
 
-to another name, so a new world will be generated from the beginning with the Terra 1-to-1 generator. (Not changing the name will keep the previous generation type of the world, which is default)
+to another name, so a new world will be generated from the beginning with the Terra 1-to-1 generator. (Not changing the name will keep the previous generation type of the world, which is the default)
 
-- **RECOMMENDED**: After re-running your server for the second time, you should now have a Terra 1-to-1 world loaded and generating properly, however to limit load on the server side, change the:
+- **RECOMMENDED**: After re-running your server for the second time, you should now have a Terra 1-to-1 world loaded and generating properly, however, to limit the load on the server-side, change the:
 
   ```properties
   view-distance=16
@@ -36,7 +32,7 @@ to another name, so a new world will be generated from the beginning with the Te
   vertical-view-distance=-1
   ```
 
-  to a number of chunks that your server can handle, and re-run your server (using -1 is whatever the player's vertical distance is, for all players), you may will need to mess with these numbers until you get a stable server setting.
+  to a number of chunks that your server can handle, and re-run your server (using -1 is whatever the player's vertical distance is, for all players), you may well need to mess with these numbers until you get a stable server setting.
 
 We also recommend launching your Forge Server allocating more RAM in the JVM arguments:
 
