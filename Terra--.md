@@ -1,5 +1,3 @@
-# Terra++
-
 ### Developed by the BuildTheEarth Development Team
 
 ### Fork of the [Terra 1 to 1](https://github.com/orangeadam3/terra121) project and submod of [CubicChunks](https://github.com/OpenCubicChunks/CubicChunks) and [CubicWorldGen](https://github.com/OpenCubicChunks/CubicWorldGen/).
