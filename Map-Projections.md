@@ -1,6 +1,4 @@
-# Map Projections
-
-It is mathmatically imposible to create a perfect map of a globe and minecraft is inherently flat. Therefore, some distortion must be made when creating the world. The way this distortion is expressed can vary based on what properties the user wants. This is generaly a trade-off between shape accuracy and area accuracy. Any projection can be described as two equations relating longitude and latitude to the 2D x/y coordinates.
+It is mathematically impossible to create a perfect map of a globe and Minecraft is inherently flat. Therefore, some distortion must be made when creating the world. The way this distortion is expressed can vary based on what properties the user wants. This is generally a trade-off between shape accuracy and area accuracy. Any projection can be described as two equations relating longitude and latitude to the 2D x/y coordinates.
 
 ```
 λ = longitude
@@ -41,7 +39,7 @@ y = φ
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/b/b9/Sinusoidal_projection_SW.jpg)
 
-This is an equal area projection so any region will have the exact same area in the game as they do on earth. This comes at the cost of high shape distortion This projection is fairly fast will give you the best performance of any equal area projection. (except mabye Gall-Peters (not supported currently))
+This is an equal-area projection so any region will have the exact same area in the game as they do on earth. This comes at the cost of high shape distortion This projection is fairly fast will give you the best performance of any equal-area projection. (except maybe Gall-Peters (not supported currently))
 
 [wikipedia](https://en.wikipedia.org/wiki/Sinusoidal_projection)
 
@@ -59,7 +57,7 @@ y = log(tan(½φ + 45°)))
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/7/73/Mercator_projection_Square.JPG)
 
-This is the most common projection and is similar the ones used on openstreetmap, google maps, and most modern maps. The shapes (technically the angles) are perfect but the areas are famously way off near the pole (Greenland is not the same size as Africa, dispite what this map says). It is also fairly slow so may lag more than simpler projections.
+This is the most common projection and is similar to the ones used on OpenStreetMap, Google maps, and most modern maps. The shapes (technically the angles) are perfect but the areas are famously way off near the pole (Greenland is not the same size as Africa, despite what this map says). It is also fairly slow so may lag more than simpler projections.
 
 [wikipedia](https://en.wikipedia.org/wiki/Mercator_projection)
 
@@ -79,7 +77,7 @@ where
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/6/61/Equal_Earth_projection_SW.jpg)
 
-This is a relatively new projection. It maintains area but also tries to have less shape distortion than Sinusoidal. It was invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018. The formula is by far the most complicated and slowest of those listed above. (Reversing it requires solving a 9th degree polynomial)
+This is a relatively new projection. It maintains area but also tries to have less shape distortion than Sinusoidal. It was invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018. The formula is by far the most complicated and slowest of those listed above. (Reversing it requires solving a 9th-degree polynomial)
 
 [wikipedia](https://en.wikipedia.org/wiki/Equal_Earth_projection)
 
@@ -94,7 +92,7 @@ Area Distortion: Low
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Dymaxion_projection.png/1920px-Dymaxion_projection.png)
 
-A relatively complex projection based on [Buckminster Fuller's Dymaxion map](https://en.wikipedia.org/wiki/Dymaxion_map). It projections the earth onto an icosahedron (a shape with 20 sides) and then unfolds that shape into it's net. The shape is split in such a way so that the map is discontinous only over the ocean.
+A relatively complex projection based on [Buckminster Fuller's Dymaxion map](https://en.wikipedia.org/wiki/Dymaxion_map). It projections the earth onto an icosahedron (a shape with 20 sides) and then unfolds that shape into its net. The shape is split in such a way so that the map is discontinuous only over the ocean.
 
 This map shows a more complete image of the earth's landmasses with places like Antarctica shown completely in one appropriately-sized region on the map. This map does not have perfect shape or area distortion but has very low overall distortion. The downside is that it is very very slow to compute compared to the above projections. Also north is not always in the same direction, unlike the above projections.
 
