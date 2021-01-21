@@ -8,7 +8,7 @@ This guide is split into two parts.
 | Preparing your dataset | Generating/using your dataset |
 | --- | --- |
 | This guide teaches you how to prepare your dataset, if your dataset is in any other format then `GeoTIFF (.tif)`, for example, if you wish to use LiDAR data. | The second part teaches you, how to generate/use the optimized dataset | 
-| [Link to part one](https://github.com/BuildTheEarth/terraplusplus/wiki/Dataset_preperation) | Read bellow |
+| [Link to Part one](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset) | Read bellow |
 
 Part two: Generating/using your dataset
 ---------------------------------------
