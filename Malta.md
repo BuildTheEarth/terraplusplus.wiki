@@ -51,3 +51,6 @@ Guide
 
 ### C. Importing your dataset
 - From here on forward, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide), starting at step B, but be sure to use `EPSG:23033` as the crs for the imported layer and when asked which transformation to use in the `Select Transformation` window, select the one that has an area of use: `World - N hemisphere - 12°E to 18°E, Malta - onshore` (9th one)
+
+#### Need help or have a question?
+You can contact me on Discord, under `davixdevelop#3914`, or you can join us on our [BTE Development Hub](https://discord.gg/NADEYzFQ) on Discord, and ask away under the `#terraplusplus-support` channel.
