@@ -22,7 +22,8 @@ Part two: Generating/using your dataset
 - Close the window
 
 ### B. Importing your dataset
-> Note: This assumes, your dataset is already in the `GeoTIFF (.tif)` format. If not, go [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Dataset_preperation)
+> Note: This assumes, your dataset is already in the `GeoTIFF (.tif)` format. If not, go [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Dataset_preperation).
+> You can also find a version of the import script that imports all files in a folder, including subfolders [here](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/loadraster_folder_recursive.py).
 
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/import_dem.png "QGIS - Import dem procedure")
 - Next, navigate to `Plugins/Python Console` in the toolbar
