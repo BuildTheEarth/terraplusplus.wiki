@@ -1,7 +1,7 @@
 Custom Terrain from Lidar data/Raster data
 ------------------------------------------
 
-This guide is intended for those who wish to use the custom terrain feature for Terra++ and wish to use lidar/raster data as the data source. Before you continue, check if your country already has a guide [here](https://github.com/DavixDevelop/TerraLidar/tree/master/countries). 
+This guide is intended for those who wish to use the custom terrain feature for Terra++ and wish to use lidar/raster data as the data source. Before you continue, check if your country already has a guide [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries).
 
 This guide is split into two parts.
 
@@ -10,12 +10,10 @@ This guide is split into two parts.
 | This guide teaches you how to prepare your dataset, if your dataset is in any other format then `GeoTIFF (.tif)`, for example, if you wish to use LiDAR data. | The second part teaches you, how to generate/use the optimized dataset | 
 | [Link to part one](https://github.com/BuildTheEarth/terraplusplus/wiki/Dataset_preperation) | Read bellow |
 
-Generating/using your dataset 
------------------------------
-
-A. QGIS preparation & QMetaTiles plugin
+Part two: Generating/using your dataset
 ---------------------------------------
 
+### A. QGIS preparation & QMetaTiles plugin
 - First, download and install the latest version of QGIS in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
 - After installing, open it
 - Navigate to `Plugins/Manage And Install Plugins...` in the toolbar
@@ -23,8 +21,7 @@ A. QGIS preparation & QMetaTiles plugin
 - Click on the result and install it
 - Close the window
 
-B. Importing your dataset
--------------------------
+### B. Importing your dataset
 > Note: This assumes, your dataset is already in the `GeoTIFF (.tif)` format. If not, go [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Dataset_preperation)
 
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/import_dem.png "QGIS - Import dem procedure")
@@ -41,8 +38,7 @@ B. Importing your dataset
 - The script outputs the progress into the Log Messages panel
 - Once It's done QGIS will send you a notification
 
-C. Setting up the project
--------------------------
+### C. Setting up the project
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/setting_up.png "QGIS - Setting up the project")
 - Select all your imported layers in the left and right-click on them
 - Navigate to `Set CRS/Set Layer CRS...`
@@ -53,8 +49,7 @@ C. Setting up the project
 - Click on WGS 84 and click `OK`
 - Make sure the layers are in the right location over the map
 
-D. Generating tiles
--------------------
+### D. Generating tiles
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/generating_tiles.png "QMetaTiles - Generating tiles")
 - Delete the `OpenStreetMap` layer
 - Navigate to `Plugins/QMetaTiles/QMetaTiles`
@@ -69,8 +64,7 @@ D. Generating tiles
 - This will take quite a while depending on how large an area you have
 - Once It's finished you can close QGIS
 
-E. Using your generated dataset
--------------------------------
+### E. Using your generated dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/heights_config.png "heights_config.json")
 - Download and install Terra++ from [here](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/) or build it yourself from [here](https://github.com/BuildTheEarth/terraplusplus)
 
