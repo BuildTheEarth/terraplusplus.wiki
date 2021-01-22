@@ -8,7 +8,7 @@ Depending on your dataset type, you will be using one of the following three scr
 | **Description** | Suitable, if your LiDAR data, contains only ground points | Suitable, if your LiDAR data contains both ground and off-ground points (Like trees, buildings...) | Suitable, if your raster data is in any other format than `GeoTIFF (.tif)` and can be opened using [GDAL](https://gdal.org/drivers/raster/index.html) |
 | **Software needed** | CloudCompare and QGIS | CloudCompare with the **modified qCSF plugin** and QGIS | QGIS |
 
-Regardless, of which script you choose, all follow the same general procedure.
+Regardless, of which script you choose, all follow the same general procedure. Each script also contains comments if you want to change something, like for which formats should the script scan for. For example, in the `convert_dem.py` script, you would change the `line:56`, to the format your dataset uses, that [GDAL](https://gdal.org/drivers/raster/index.html) can open.
 
 Part one: Preparing your dataset
 --------------------------------
