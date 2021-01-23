@@ -78,8 +78,8 @@ Part two: Generating/using your dataset
 - Here click on `data` and make sure `overrideDefaultElevation` is set to `true`
 - Save the options and create a new world using the usual Build The Earth settings
 - Once in the world loads, exit the game
-- Copy `heights.json5`, which can be found under `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights), and paste it in the same folder
-- Rename the copy to `heights.json` and open it in a text editor
+- Copy `default.json5`, which can be found under `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights), and paste it in the same folder
+- Rename the copy to `default.json` and open it in a text editor
 - To make your life easier, select and copy the default configuration (As shown in the picture, in step 1)
 - Make sure to put a comma after the closing curly bracket and press `Enter` to enter a new line, like show in the picture, in step 2
 - Paste in the previous selection
