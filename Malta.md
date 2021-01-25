@@ -8,7 +8,7 @@ This guide uses data from the airborne LIDAR survey conducted as part of the ERD
 Introduction
 ------------
 
-This guide is intended for those who wish to create a custom terrain dataset to use in Malta. The guide only shows you how to download and generate the DEM(digital elevation model), to be used in the main guide. For this guide to work, you will need to install CloudCompare with the modified qCSF plugin for CloudCompare. After you complete all the steps, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide), starting at step B. 
+This guide is intended for those who wish to create a custom terrain dataset to use in Malta. The guide only shows you how to download and generate the DEM(digital elevation model), to be used in the main guide. For this guide to work, you will need to install CloudCompare and QGIS. After you complete all the steps, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide), starting at step B. 
 
 Guide
 -----
@@ -16,7 +16,6 @@ Guide
 ### A. CloudCompare & QGIS preparation
 - Download and install CloudComapre v2.11 from [here](https://www.danielgm.net/cc)
 - Download and install the latest version of QGIS in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
-- Download the [QCSF_PLUGIN.dll](https://github.com/DavixDevelop/TerraLidar/raw/master/qCSF/QCSF_PLUGIN.dll) file and place it in the plugins folder (default: `C:\Program Files\CloudCompare\plugins`). If you wish to build the plugin yourself, you can find the source files [here](https://github.com/DavixDevelop/TerraLidar/tree/master/qCSF) and follow the instructions from [here](https://github.com/CloudCompare/CloudCompare).
 
 ### B. Generating dem files
 #### Downloading lidar data
