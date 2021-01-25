@@ -39,7 +39,7 @@ Let's take another example with a point cloud that has more classifications. As 
 
 If you are not sure, to which number set the starting and ending value, you can play around with the slider until only the ground is colored. To navigate around the point cloud, use the scroll wheel to zoom, left-click and holder to rotate, and right-click, hold and move the mouse to move around. Just make sure your minimum and maximum value fall directly on your selected starting and ending interval/break (as shown with the vertical lines under the slider).
 
-#### E: To the second part
+#### E: Back to the first part
 - Once you've gathered the classification index, classification minimum, and maximum value, you can continue on with [Part one: Preparing your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset), starting at step B. 
 - The only difference is, that once you open the [`export_dem_classification.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/export_dem_classification.py) script, besides setting up the usual input and output path, you will need to change the variable `min_range` (line:17) value to your classification minimum value, the variable `max_range` (line:18) value to your classification maximum value and the variable `scalar_index` (line:19) value to your classification index.
 
