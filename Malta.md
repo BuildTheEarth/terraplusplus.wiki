@@ -14,8 +14,8 @@ Guide
 -----
 
 ### A. CloudCompare & QGIS preparation
-- Download and install CloudComapre v2.11 from [here](https://www.danielgm.net/cc)
-- Download and install the latest version of QGIS in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
+- Download and install the latest stable release of **CloudComapre (2.11.3 Anoia)** from [here](https://www.danielgm.net/cc)
+- Download and install the latest version of **QGIS (3.16)** in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
 
 ### B. Generating dem files
 #### Downloading lidar data
