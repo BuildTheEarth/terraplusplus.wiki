@@ -15,8 +15,8 @@ Part one: Preparing your dataset
 --------------------------------
 
 ### A. Software preparation
-- `CloudCompare` : Download and install CloudComapre v2.11 from [here](https://www.danielgm.net/cc)
-- `QGIS` : Download and install the latest version of QGIS in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
+- `CloudCompare` : Download and install the latest stable release of **CloudComapre (2.11.3 Anoia)** from [here](https://www.danielgm.net/cc)
+- `QGIS` : Download and install the latest version of **QGIS (3.16)** in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
 - `CloudCompare qCSF plugin` : Download the [QCSF_PLUGIN.dll](https://github.com/DavixDevelop/TerraLidar/raw/master/qCSF/QCSF_PLUGIN.dll) file and place it in the plugins folder (default: `C:\Program Files\CloudCompare\plugins`). If you wish to build the plugin yourself, you can find the source files [here](https://github.com/DavixDevelop/TerraLidar/tree/master/qCSF) and follow the instructions from [here](https://github.com/CloudCompare/CloudCompare).
 > Note: The modified qCSF plugin will be incorporated in the future CloudComapre v2.12 release
 
