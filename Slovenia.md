@@ -59,7 +59,7 @@ Guide
 > Note: If you used [Joerd](https://github.com/DavixDevelop/joerd/tree/Slovenia_lidar_dataset) to get the DEM, you can skip step B. You can then find the files in `/joerd/source/dmr1`
 
 ### C. Importing your dataset
-- From here on forward, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide), starting at step B. If imported correctly, you should not need to set the crs for the imported layer/s, but if didn't, set the layer crs to `EPSG:3794`.
+- From here on forward, follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#b-importing-your-dataset), starting at step B. If imported correctly, you should not need to set the crs for the imported layer/s, but if didn't, set the layer crs to `EPSG:3794`.
 
 #### Need help or have a question?
 You can contact me on Discord, under `davixdevelop#3914`, or you can join us on our [BTE Development Hub](https://discord.gg/NADEYzFQ) on Discord, and ask away under the `#terraplusplus-support` channel.
