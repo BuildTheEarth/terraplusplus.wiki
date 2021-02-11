@@ -46,7 +46,7 @@ Part two: Generating/using your dataset
 - In the opened window choose the same coordinate reference system your lidar/source dataset uses (ex. Slovenia 1996 / Slovene National Grid). If you have problems with this step, select the layer, go to Layers/Save as, set the CRS, save the file/files and repeat the C section.
 - Click `OK`
 - In the bottom right corner click the current project coordinate reference system (ex EPSG...)
-- In the opened windows search for `EPSG:4326` (WGS 84)
+- In the opened windows search for **EPSG:4326** (WGS 84)
 - Click on WGS 84 and click `OK`
 - Make sure the layers are in the right location over the map
 
