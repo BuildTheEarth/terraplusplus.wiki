@@ -69,15 +69,42 @@ Part two: Generating/using your dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/heights_config.png "heights_config.json")
 - Download and install Terra++ from [here](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/) or build it yourself from [here](https://github.com/BuildTheEarth/terraplusplus)
 
-> Note: Recently the mod went through a large improvement, so if you have problems with loading previous saves, contact me on Discord (Scroll down for contact)
+> **Note: Recently the mod went through a large improvement, so if you have problems with loading previous saves, contact me on Discord (Scroll down for contact).**
+> **Alternatively, you can download [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases/tag/v2.8.0-win), expand your save, expand `level.dat`, expand `Data`, scroll down to `generatorOptions`, double click on it and paste the following into the text box:**
 
-> Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using the usual Build The Earth settings
+```json
+{
+    "projection": {
+        "scale": {
+            "delegate": {
+                "flip_vertical": {
+                    "delegate": {
+                        "bte_conformal_dymaxion": {}
+                    }
+                }
+            },
+            "x": 7318261.522857145,
+            "y": 7318261.522857145
+        }
+    },
+    "useDefaultHeights": true,
+    "useDefaultTrees": true,
+    "version": 2
+}
+```
+> **After that, click on `OK`, and click on the save icon.**
 
-- Deownload [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json), and move it to `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights)
+> **Note: As the new heights config is different from the old one, it is very important that you recreate your heights config, using the provided [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json) file**
+
+> **It is also very important that your heights folder doesn't contain the old default.json5 or any file with the json5 extension.**
+
+> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using the usual Build The Earth settings**
+
+- Download [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json), and move it to `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights)
 - Open `heights.json` in a text editor
-- As shown in the picture, in step 1, replace `{path to dataset}` with your path to your dataset, for example, `C:/Users/david/Documents/Minecraft/CustomTerrain/Flats`
-- Next to it, as shown in step 2, replace `{zoom level}` with the level of zoom, you rendered your dataset under
-- Finally, as shown in step 3, also replace `{zoom level}` with the level of zoom, you rendered your dataset under
+- As shown in the picture, in step 1, replace `(path to dataset)` with your path to your dataset, for example, `C:/Users/david/Documents/Minecraft/CustomTerrain/Flats`
+- Next to it, as shown in step 2, replace `(zoom level)` with the level of zoom, you rendered your dataset under
+- Finally, as shown in step 3, also replace `(zoom level)` with the level of zoom, you rendered your dataset under
 - Save the file, open Minecraft, and load the save you've created or create a new world using the usual Build The Earth settings
 - Once your world loads, navigate to your desired location using the /tpll command and it should load your custom terrain
 
