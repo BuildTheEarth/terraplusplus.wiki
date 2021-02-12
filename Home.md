@@ -6,11 +6,11 @@
 
 ## What is it?
 
-Terra++ is a fork of Terra 1 to 1 (a mod that utilizes public online datasets to generate the Earth's structures and features without any unfamiliar blocks or biomes at a 1 to 1 scale) which aims to greatly improve the performance, fix bugs and add new, useful and fast features to the original mod. 
+Terra++ is a fork of Terra 1 to 1 (a mod that utilizes public online datasets to generate the Earth's structures and features without any unfamiliar blocks or biomes at a 1 to 1 scale) which aims to greatly improve the performance, fix bugs, and add new, useful and fast features to the original mod. 
 
-The mod is constantly being worked on and being updated as we add more features and fine tune the mod to achieve a better connection between the real world and the world of blocks.
+The mod is constantly being worked on and being updated as we add more features and fine-tune the mod to achieve a better connection between the real world and the world of blocks.
 
-The latest version can always be compiled from [our Github](https://github.com/BuildTheEarth/terraplusplus), however a version of it will always be included with the BTE modpack, and we'll do our best to keep it up to date.
+The latest version can always be compiled from [our Github](https://github.com/BuildTheEarth/terraplusplus), however, a version of it will always be included with the BTE modpack, and we'll do our best to keep it up to date.
 
 ## Features
 
@@ -20,7 +20,7 @@ The latest version can always be compiled from [our Github](https://github.com/B
 - Oceans based on elevation with depth data
 - "Customize World" GUI that does not require MalisisCore
 - Teleport by latitude and longitude using `/tpll latitude longitude [elevation]`
-- Ore spawning just below surface
+- Ore spawning just below the surface
 - Caves, Dungeons, and other standard underground features are still available and procedurally generated using CubicWorldGen as a baseline. Though, they are left disabled by default unless modified in the generator settings.
 
 ## Permissions
@@ -49,4 +49,8 @@ The latest version can always be compiled from [our Github](https://github.com/B
 Releases will not be found from within GitHub, but rather on our [Jenkins Continuous Integration server](https://jenkins.daporkchop.net/job/BuildTheEarth) kindly provided by DaPorkchop. Everything is automatically built and compiled for every single commit, so you can always snag the latest release.
 ### [Latest Release Download Link](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/lastSuccessfulBuild/artifact/build/libs/)
 
-If you want to build it yourself manually, even though Jenkins does it for you, here are the [building instructions](BUILD_INSTRUCTIONS.md).
+If you want to build it yourself manually, even though Jenkins does it for you, here are the [building instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Build-Instructions).
+
+## Using
+To create a new Build the Earth world, use the **World Type: Build the Earth**, in the "More World Options..." screen.
+![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/options_screen.png "World Type: Build the Earth")
