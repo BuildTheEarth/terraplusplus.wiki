@@ -6,11 +6,11 @@
 
 ## What is it?
 
-Terra++ is a fork of Terra 1 to 1 (a mod that utilizes public online datasets to generate the Earth's structures and features without any unfamiliar blocks or biomes at a 1 to 1 scale) which aims to greatly improve the performance, fix bugs, and add new, useful and fast features to the original mod. 
+Terra++ is a fork of Terra 1 to 1 (a mod that utilizes public online datasets to generate the Earth's structures and features without any unfamiliar blocks or biomes at a 1 to 1 scale) which aims to greatly improve the performance, fix bugs and add new, useful and fast features to the original mod. 
 
-The mod is constantly being worked on and being updated as we add more features and fine-tune the mod to achieve a better connection between the real world and the world of blocks.
+The mod is constantly being worked on and being updated as we add more features and fine tune the mod to achieve a better connection between the real world and the world of blocks.
 
-The latest version can always be compiled from [our Github](https://github.com/BuildTheEarth/terraplusplus), however, a version of it will always be included with the BTE modpack, and we'll do our best to keep it up to date.
+The latest version can always be compiled from [our Github](https://github.com/BuildTheEarth/terraplusplus), however a version of it will always be included with the BTE modpack, and we'll do our best to keep it up to date.
 
 ## Features
 
@@ -20,24 +20,16 @@ The latest version can always be compiled from [our Github](https://github.com/B
 - Oceans based on elevation with depth data
 - "Customize World" GUI that does not require MalisisCore
 - Teleport by latitude and longitude using `/tpll latitude longitude [elevation]`
-- Ore spawning just below the surface
+- Ore spawning just below surface
 - Caves, Dungeons, and other standard underground features are still available and procedurally generated using CubicWorldGen as a baseline. Though, they are left disabled by default unless modified in the generator settings.
 
-## Permissions
-- `terraplusplus.admin` - Gives access to all terra++ features and commands
-- `terraplusplus.commands.terra` - Gives access to `/terra`
-- `terraplusplus.commands.terra.utilities` - Gives access to terra++ utilities
-- `terraplusplus.commands.tpll` - Gives access to `/tpll`
+## Commands and Permissions
+- [Click Here](https://github.com/BuildTheEarth/terraplusplus/wiki/Commands) to view a list of all commands and permissions
 
 ## APIs:
 
-- Elevation data: [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/). (© [Mapzen](https://www.mapzen.com/rights), and [others](https://github.com/tilezen/joerd/blob/master/docs/attribution.md))
-- Tree cover data: [ARCGIS REST TreeCover2000 Image Server hosted by the World Resources Institute](https://gis-treecover.wri.org/arcgis/rest/services/TreeCover2000/ImageServer)
-- Road data: [OpenStreetMap](https://www.openstreetmap.org/) under the [Open Database License](https://www.openstreetmap.org/copyright). It is downloaded in real-time using a public [Overpass API](http://overpass-api.de/) instance. (© OpenStreetMap contributors)
-- Climate data: [The University of Delaware Center for Climatic Research's Climate Data Archive](http://climate.geog.udel.edu/~climate/html_pages/archive.html)
-- Soil suborder data: [USDA Natural Resources Conservation Service's Global Soil Region Map](https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/use/?cid=nrcs142p2_054013)
-
-### [More comprehensive copyright and source description](SOURCES.md)
+- Tree cover data: [ARCGIS REST TreeCover2000 Image Server hosted by the World Resources Institute](https://gis-treecover.wri.org/arcgis/rest/services/TreeCover2000/ImageServer) hosted by [@daPorkchop_](https://github.com/DaMatrix)
+- Road data: [OpenStreetMap](https://www.openstreetmap.org/) under the [Open Database License](https://www.openstreetmap.org/copyright). It is downloaded in real-time using [TerraPlusPlusOSMTileGen](https://github.com/DaMatrix/TerraPlusPlusOSMTileGen) hosted by [@daPorkchop_](https://github.com/DaMatrix). (© OpenStreetMap contributors)
 
 ## Prerequisites
 
@@ -49,8 +41,4 @@ The latest version can always be compiled from [our Github](https://github.com/B
 Releases will not be found from within GitHub, but rather on our [Jenkins Continuous Integration server](https://jenkins.daporkchop.net/job/BuildTheEarth) kindly provided by DaPorkchop. Everything is automatically built and compiled for every single commit, so you can always snag the latest release.
 ### [Latest Release Download Link](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/lastSuccessfulBuild/artifact/build/libs/)
 
-If you want to build it yourself manually, even though Jenkins does it for you, here are the [building instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Build-Instructions).
-
-## Using
-To create a new Build the Earth world, use the **World Type: Build the Earth**, in the "More World Options..." screen.
-![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/options_screen.png "World Type: Build the Earth")
+If you want to build it yourself manually, even though Jenkins does it for you, here are the [building instructions](BUILD_INSTRUCTIONS.md).
