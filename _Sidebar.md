@@ -8,6 +8,7 @@
     - [Malta](https://github.com/BuildTheEarth/terraplusplus/wiki/Malta)
     - [Slovenia](https://github.com/BuildTheEarth/terraplusplus/wiki/Slovenia)
 - [Creating a new BTE world](https://github.com/BuildTheEarth/terraplusplus/wiki/Creating-a-new-world)
+- [Loading an existing world](https://github.com/BuildTheEarth/terraplusplus/wiki/Loading-existing-world)
 - [Building Troubleshooting](https://github.com/BuildTheEarth/terraplusplus/wiki/Building-Troubleshooting)
 - [Server Run Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Server-Run-Instructions)
 - [Attribution](https://github.com/BuildTheEarth/terraplusplus/wiki/Attribution)
