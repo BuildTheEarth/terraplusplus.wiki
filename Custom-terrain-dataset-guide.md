@@ -70,33 +70,10 @@ Part two: Generating/using your dataset
 - Download and install Terra++ from [here](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/) or build it yourself from [here](https://github.com/BuildTheEarth/terraplusplus)
 
 > **Note: Recently the mod went through a large improvement, so if you have problems with loading previous saves, contact me on Discord (Scroll down for contact).**
-> **Alternatively, you can download [NBTExplorer](https://github.com/jaquadro/NBTExplorer/releases/tag/v2.8.0-win), expand your save, expand `level.dat`, expand `Data`, scroll down to `generatorOptions`, double click on it and paste the following into the text box:**
-
-```json
-{
-    "projection": {
-        "scale": {
-            "delegate": {
-                "flip_vertical": {
-                    "delegate": {
-                        "bte_conformal_dymaxion": {}
-                    }
-                }
-            },
-            "x": 7318261.522857145,
-            "y": 7318261.522857145
-        }
-    },
-    "useDefaultHeights": true,
-    "useDefaultTrees": true,
-    "version": 2
-}
-```
-> **After that, click on `OK`, and click on the save icon.**
 
 > **Note: As the new heights config is different from the old one, it is very important that you recreate your heights config, using the provided [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json) file**
 
-> **It is also very important that your heights folder doesn't contain the old default.json5 or any file with the json5 extension.**
+> **It is also very essential that your heights folder doesn't contain the old default.json5 or any file with the json5 extension. If it does, you must also delete the .json file and set it up again, by following the steps below**
 
 > **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using the `World Type: Build The Earth`**
 
