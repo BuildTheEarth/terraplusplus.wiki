@@ -7,6 +7,7 @@
   - [Individual country guides](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries)
     - [Malta](https://github.com/BuildTheEarth/terraplusplus/wiki/Malta)
     - [Slovenia](https://github.com/BuildTheEarth/terraplusplus/wiki/Slovenia)
+- [Creating a new BTE world](https://github.com/BuildTheEarth/terraplusplus/wiki/Creating-a-new-world)
 - [Building Troubleshooting](https://github.com/BuildTheEarth/terraplusplus/wiki/Building-Troubleshooting)
 - [Server Run Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Server-Run-Instructions)
 - [Attribution](https://github.com/BuildTheEarth/terraplusplus/wiki/Attribution)
