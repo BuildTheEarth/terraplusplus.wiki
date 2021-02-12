@@ -98,14 +98,14 @@ Part two: Generating/using your dataset
 
 > **It is also very important that your heights folder doesn't contain the old default.json5 or any file with the json5 extension.**
 
-> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using the usual Build The Earth settings**
+> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using the World Type: Build The Earth**
 
 - Download [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json), and move it to `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights)
 - Open `heights.json` in a text editor
 - As shown in the picture, in step 1, replace `(path to dataset)` with your path to your dataset, for example, `C:/Users/david/Documents/Minecraft/CustomTerrain/Flats`
 - Next to it, as shown in step 2, replace `(zoom level)` with the level of zoom, you rendered your dataset under
 - Finally, as shown in step 3, also replace `(zoom level)` with the level of zoom, you rendered your dataset under
-- Save the file, open Minecraft, and load the save you've created or create a new world using the usual Build The Earth settings
+- Save the file, open Minecraft, and load the save you've created or create a new world using the **World Type: Build The Earth**
 - Once your world loads, navigate to your desired location using the /tpll command and it should load your custom terrain
 
 #### Need help or have a question?
