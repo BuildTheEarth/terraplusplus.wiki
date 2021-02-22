@@ -1,64 +1,58 @@
-After completing the [Build Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Build-Instructions). Using a Forge server (can be installed through [standard Forge installer](http://files.minecraftforge.net/)), run the server once completely (enable the EULA, and generate a new world), move CubicChunks, CubicWorldGen, and the Terra 1-to-1 jar to the server's mod folder.
+## Server pack
 
-- Inside of the server.properties file change:
+Check out our [official server pack](https://github.com/Rickleuf/BTE-Server/releases) if you want to easily setup a server.
+
+## Manual setup
+
+Setup a Forge server (which can be installed through the [standard Forge installer](http://files.minecraftforge.net/)), and install the CubicChunks, CubicWorldGen, and Terra++ jars to the `/mods/` directory.
+
+Inside of the `server.properties` file, change:
 
 ```properties
 level-type=default
 ```
 
-to 
+to
 
 ```properties
 level-type=EarthCubic
 ```
 
-- change the name of the 
+And change the default world name ("world"):
 
 ```properties
 level-name=world
 ```
 
-to another name, so a new world will be generated from the beginning with the Terra 1-to-1 generator. (Not changing the name will keep the previous generation type of the world, which is the default)
+To something else, so that a new world is generated with Terra++.
 
-- **RECOMMENDED**: After re-running your server for the second time, you should now have a Terra 1-to-1 world loaded and generating properly, however, to limit the load on the server-side, change the:
+### Recommended
 
-  ```properties
-  view-distance=16
-  ```
+You should now have a Terra++ server loaded and generating properly. But to limit load on the server, change:
 
-  and
-
-  ```properties
-  vertical-view-distance=-1
-  ```
-
-  to a number of chunks that your server can handle, and re-run your server (using -1 is whatever the player's vertical distance is, for all players), you may well need to mess with these numbers until you get a stable server setting.
-
-We also recommend launching your Forge Server allocating more RAM in the JVM arguments:
-
-```bash
-<JAVA_HOME>/bin/java -Xmx####(suffix) -jar forge-<MCVERSION>-<FORGEVERSION>.jar
+```properties
+view-distance=16
 ```
 
-**(Remember using a capital letter as the suffix is different from using a lowercase letter when specifying memory size)**:
+And:
 
-**-Xmx1G** is 1 gigabyte
+```properties
+vertical-view-distance=-1
+```
 
-**-Xmx8G** is 8 gigabytes
+To a number of chunks that your server can handle, and re-run your server (using `-1` is whatever the player's vertical distance is, for all players), you may need to tweak these numbers until you get a stable server setting.
 
-**-Xmx16G** is 16 gigabytes
+### Allocating RAM
 
-......and so on.
+We also recommend launching your Forge server with more RAM in the JVM arguments:
 
-However,
+    <JAVA_HOME>/bin/java -Xmx#### -jar forge-<MCVERSION>-<FORGEVERSION>.jar
 
-**-Xmx1g** is 1 gigabit (125 Megabytes)
+Here, replace `####` with the amount you need. Remember to use a capital letter (`G` instead of `g`).
 
-**-Xmx8g** is 8 gigabit (1 Gigabyte)
+-   `-Xmx1G`: 1 gigabyte
+-   `-Xmx8G`: 8 gigabytes
+-   `-Xmx16G`: 16 gigabytes
+-   ...
 
-**-Xmx16g** is 16 gigabit (2 Gigabytes, default Minecraft memory)
-......and so on.
-
-
-
-Join the server (ensure you have CubicChunks loaded in your client at least when joining), if you end up on Null Island upon spawning, then you have properly gotten Terra 1-to-1 loaded on your server,   assuming you have Server operator power, try teleporting to a [real-world location](COOL_LOCATIONS.md).
+Join the server with the required mods. If you end up spawning on the mushroom island, then you have properly loaded Terra++ on your server.
