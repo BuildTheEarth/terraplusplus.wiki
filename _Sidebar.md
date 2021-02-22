@@ -17,7 +17,5 @@
 #### Other
 - [Calculate coords](https://github.com/BuildTheEarth/terraplusplus/wiki/Calculate-coords)
 - [Cool locations](https://github.com/BuildTheEarth/terraplusplus/wiki/Cool-locations)
-- [Creations showcase](https://github.com/BuildTheEarth/terraplusplus/wiki/Creations-showcase)
 - [Screenshot Showcase](https://github.com/BuildTheEarth/terraplusplus/wiki/Screenshot-Showcase)
 - [Map Projections](https://github.com/BuildTheEarth/terraplusplus/wiki/Map-Projections)
-
