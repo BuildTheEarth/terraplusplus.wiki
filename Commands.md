@@ -1,7 +1,7 @@
 A list of commands and their functions. 
 
 ## General Commands
-Permission: `terraplusplus.commands.terra`
+Permission: `terraplusplus.command.terra`
 * `/terra info` - Displays T++ Version
 * `/terra where` - Displays command lat/long of player
 * `/terra world` - Displays projection settings of current world
@@ -10,8 +10,8 @@ Permission: `terraplusplus.commands.terra`
 * `/terra distortion` - Shows the distortion of the current world
 
 ## Terra Teleport (/tpll)
-Permission: `terraplusplus.commands.tpll`
-Admin Permission: `terraplusplus.admin` - Allows you to teleport other players
+Permission: `terraplusplus.command.tpll`
+Admin Permission: `terraplusplus.others` - Allows you to teleport other players
 * `/tpll [target player] <latitude> <longitude> [altitude]`
 
 The latitude and longitude field accepts many types of coordinates:
