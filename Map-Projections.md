@@ -1,112 +1,92 @@
-It is mathematically impossible to create a perfect map of a globe and Minecraft is inherently flat. Therefore, some distortion must be made when creating the world. The way this distortion is expressed can vary based on what properties the user wants. This is generally a trade-off between shape accuracy and area accuracy. Any projection can be described as two equations relating longitude and latitude to the 2D x/y coordinates.
+# Projections
 
-```
-λ = longitude
-φ = latitude
-x = x-coordinate
-y = y-coordinate
-```
+It's mathematically imposible to create a perfect flat projection of a globe... and Minecraft is flat. Therefore, some distortion will always show when projecting the Earth. The level of this distortion varies based on the properties used for the project.
 
-## Equirectangular
-Speed: Fastest
+Generally, this means a trade-off between _shape accuracy_ and _area accuracy_. Any projection can be described as two equations relating longitude and latitude to the 2D `x` and `y` coordinates.
 
-Shape Distortion: Medium
+    λ = longitude
+    φ = latitude
 
-Area Distortion: Medium
+## [Equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection)
 
-```
-x = λ
-y = φ
-```
+-   **Speed:** Fastest
+-   **Shape distortion:** Medium
+-   **Area distortion:** Medium
+
+    x = λ
+    y = φ
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/8/83/Equirectangular_projection_SW.jpg)
 
-This is just a simple projection that does no transformation on the latitude and longitude. This is the fastest and simplest projection. It is the default projection, and has fairly decent shape and area preservation as long as you are not near the poles.
+This is a very simple projection that performs no transformation on the latitude and longitude. It's the fastest and simplest of these. It has fairly decent shape and area preservation as long as you're not near the poles.
 
-[wikipedia](https://en.wikipedia.org/wiki/Equirectangular_projection)
+## [Sinusoidal](https://en.wikipedia.org/wiki/Sinusoidal_projection)
 
-## Sinusoidal
-Speed: Fast
+-   **Speed:** Fast
+-   **Shape distortion:** High
+-   **Area distortion:** None
 
-Shape Distortion: High
-
-Area Distortion: No distortion
-
-```
-x = λcosφ
-y = φ
-```
+    x = λcosφ
+    y = φ
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/b/b9/Sinusoidal_projection_SW.jpg)
 
-This is an equal-area projection so any region will have the exact same area in the game as they do on earth. This comes at the cost of high shape distortion This projection is fairly fast will give you the best performance of any equal-area projection. (except maybe Gall-Peters (not supported currently))
+This is an equal-area projection, so any region will have the exact same area in it as it does on Earth, which comes at the cost of a high shape distortion. This projection is fairly fast and will give the best performance of any equal area projection.
 
-[wikipedia](https://en.wikipedia.org/wiki/Sinusoidal_projection)
+## [Mercator](https://en.wikipedia.org/wiki/Mercator_projection)
 
-## Mercator
-Speed: Fast
+-   **Speed:** Fast
+-   **Shape distortion:** None
+-   **Area distortion:** High
 
-Shape Distortion: No distortion
-
-Area Distortion: High
-
-```
-x = λ in radians
-y = log(tan(½φ + 45°)))
-```
+    x = λ in radians
+    y = log(tan(½φ + 45°)))
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/7/73/Mercator_projection_Square.JPG)
 
-This is the most common projection and is similar to the ones used on OpenStreetMap, Google maps, and most modern maps. The shapes (technically the angles) are perfect but the areas are famously way off near the pole (Greenland is not the same size as Africa, despite what this map says). It is also fairly slow so may lag more than simpler projections.
+This is the most common projection and is similar to the ones used by OpenStreetMap, Google Maps, and most modern maps. The shapes (or angles) are perfect, but the areas are very far from the pole. It is also fairly slower than simpler projections.
 
-[wikipedia](https://en.wikipedia.org/wiki/Mercator_projection)
+## [Equal Earth](https://en.wikipedia.org/wiki/Equal_Earth_projection)
 
-## Equal Earth
+-   **Speed:** Medium
+-   **Shape distortion:** High
+-   **Area distortion:** None
 
-Speed: Medium
-
-Shape Distortion: High
-
-Area Distortion: No distortion
-
-![Source: Wikipedia](https://wikimedia.org/api/rest_v1/media/math/render/svg/9d39c578b7c78436d1b7a33608ab7436ecc5e9dd)
+<pre><code>x = (2 √3 λcosθ) / (3(9 A<sub>4</sub> θ<sup>8</sup> + 7 A<sub>3</sub> θ<sup>6</sup> + 3 A<sub>2</sub> θ<sup>2</sup> + A<sub>1</sub>)
+y = A<sub>4</sub> θ<sup>9</sup> + A<sub>3</sub> θ<sup>7</sup> + A<sub>2</sub> θ<sup>3</sup> + A<sub>1</sub> θ</code></pre>
 
 where
 
-![Source: Wikipedia](https://wikimedia.org/api/rest_v1/media/math/render/svg/e1be68e5b603219a58709c9a42e6995d060969b7)
+<pre><code>sinθ = (√3) / 2 sin φ
+A<sub>1</sub> = 1.340264
+A<sub>2</sub> = -0.081106
+A<sub>3</sub> = 0.000893
+A<sub>4</sub> = 0.003796</pre></code>
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/6/61/Equal_Earth_projection_SW.jpg)
 
-This is a relatively new projection. It maintains area but also tries to have less shape distortion than Sinusoidal. It was invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018. The formula is by far the most complicated and slowest of those listed above. (Reversing it requires solving a 9th-degree polynomial)
-
-[wikipedia](https://en.wikipedia.org/wiki/Equal_Earth_projection)
-
+This is a relatively new projection. It maintains area but also tries to have less shape distortion than Sinusoidal. It was invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018. The formula is by far the most complicated and slowest of these—reversing it requires solving a 9th degree polynomial.
 
 ## Airocean
 
-Speed: Very Slow
-
-Shape Distortion: Low
-
-Area Distortion: Low
+-   **Speed:** Very slow
+-   **Shape distortion:** Low
+-   **Area distortion:** Low
 
 ![Source: Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Dymaxion_projection.png/1920px-Dymaxion_projection.png)
 
-A relatively complex projection based on [Buckminster Fuller's Dymaxion map](https://en.wikipedia.org/wiki/Dymaxion_map). It projections the earth onto an icosahedron (a shape with 20 sides) and then unfolds that shape into its net. The shape is split in such a way so that the map is discontinuous only over the ocean.
+This is a relatively complex projection based on the [Dymaxion map](https://en.wikipedia.org/wiki/Dymaxion_map). It projects the Earth onto an icosahedron (a polyhedron with 20 faces), and then "unfolds" that shape. The shape is split in such a way so that the map is discontinous only over the ocean.
 
-This map shows a more complete image of the earth's landmasses with places like Antarctica shown completely in one appropriately-sized region on the map. This map does not have perfect shape or area distortion but has very low overall distortion. The downside is that it is very very slow to compute compared to the above projections. Also north is not always in the same direction, unlike the above projections.
+This map shows a more complete image of the Earth's landmasses with places like Antarctica shown completely in one appropriately sized region on the map. It doesn't have a perfect shape or area distortion but it has a very low overall distortion. The downside is that it is very very slow to compute compared to the above projections, and north is not always to the same direction.
 
-## Conformal Estimate Airocean & Build The Earth (BTE) Projections 
+## BTE Airocean
 
-Speed: Very Slow
+-   **Speed:** Very slow
+-   **Shape Distortion:** Very low
+-   **Area Distortion:** Medium
 
-Shape Distortion: Almost None
+This projection is based on [Airocean](#Airocean) and Daniel Strebe's [Dymaxion-like conformal projection](https://map-projections.net/single-view/dymaxion-like-conformal). With Dann's help and that of the Build the Earth Development team, we were able to [develop the projection in just over a week](https://www.youtube.com/watch?v=0eyyuNvKNzw). We used a dataset from Daniel's projection to nearly replicate its conformal properties, meaning there is almost no shape distortion.
 
-Area Distortion: Medium
+The difference between the Airocean and the BTE projections is that the latter flips the eastern hemisphere to partially correct north. It is the official projection used for the Build the Earth project.
 
-These projections are based [#Airocean] & Daniel “daan” Strebe's [Dymaxion-like conformal projection](https://map-projections.net/single-view/dymaxion-like-conformal). With Dann's help and that of the Build the Earth projection team, we were able to [develop the projection in just over a week](https://www.youtube.com/watch?v=0eyyuNvKNzw). We used a dataset pulled from dann's projection to nearly replicate it's conformal properties, meaning there is almost no shape distortion.
-
-### Build The Earth projection
-The difference between the Conformal Estimate Airocean & Build The Earth Projections is that the Build The Earth Projection flips the eastern hemisphere to partially correct the fact that north is not always the same direction, at least in the popular build areas of Europe & The Americas. It is the official projection of the [Build The Earth](https://buildtheearth.net/) project.
-
-![BTE projection](https://github.com/BuildTheEarth/terraplusplus/blob/master/docs/images/bteproj.jpg)
+![BTE projection](https://github.com/BuildTheEarth/terraplusplus/blob/master/docs/images/projections/bte_airocean.jpg)
