@@ -1,5 +1,3 @@
-# Cool locations
-
 Here's a list of cool locations on Earth you can visit on minecraft through Terra++.
 
 ### [📍][half dome] Half Dome, California, United States
