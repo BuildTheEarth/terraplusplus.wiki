@@ -1,64 +1,60 @@
-# Cool locations on earth to visit in Minecraft
+# Cool locations
 
-You may take some fall damage, but not too much
+Here's a list of cool locations on Earth you can visit on minecraft through Terra++.
 
+### [📍][half dome] Half Dome, California, United States
 
+Significant degrade in the North American continent, slightly away from the ridge.
 
-*Half Dome, California, US*
-(Significant degrade in the North American continent, Slightly away from the ridge)
+    /tpll 37.7459026 -119.5332108
 
-```java
-/tp 3774590.26 2690 -11953321.08
-/tpll 37.7459026 -119.5332108
-```
-*Katy Freeway, Texas, US*
+### [📍][katy freeway] Katy Freeway, Texas, United States
 
-```java
-/tp 2978485 33 -9568513
-/tpll 29.78485 -95.68513
-```
-(Widest Freeway in the World)
+The widest freeway on Earth.
 
-*Grand Canyon, Arizona, US*
+    /tpll 29.78485 -95.68513
 
-```java
-/tp 3606600 2160 -11211720
-/tpll 36.06600 -112.11720
-```
+### [📍][grand canyon] Grand Canyon, Arizona, United States
 
-*Mount Everest, Solukhumbu District, Nepal*
-(Tallest mountain in the world, slightly off from the peak)
+    /tpll 36.06600 -112.11720
 
-```java
-/tp 2798884.59 8750 8692510.79
-/tpll 27.9888459 86.9251079
-```
-*Rupal Face, Nanga Parbat, Himalayas*
-(Steepest ridge/Tallest cliff in the world, slightly away from the ridge)
+### [📍][mount everest] Mount Everest, Solukhumbu District, Nepal
 
-```java
-/tp 3523770.93 7990 7458877.46
-/tpll 35.2377093 74.5887746
-```
-*Challenger Deep, Philippine Sea, Pacific Ocean*
-(Deepest point on earth)
-```java
-/tp 1774998.97 15 14249984.76
-/tpll 17.7499897 142.4998476
-```
-*San Juanito, Meta Department, Colombia*
-(small village next to Guadalupe River valley)
+The tallest mountain in the world, slightly off from the peak.
 
-```java
-/tp 445843.9 1960 -7367715.13
-/tpll 4.458439 -73.6771513
-```
-*Ozero Komsomol'skoye, Chukotka, Russia*
-(a lake right on the left hand side of the earth projection, good place to easily get to a solid cliff down to 0 if you go to -18000000)
+    /tpll 27.9888459 86.9251079
 
-```java
-/tp 6694791.83 160 -17966500.7
-/tpll 66.9479183 -179.665007
-```
+### [📍][rupal face] Rupal Face, Nanga Parbat, Himalayas
 
-There are many more to choose from, and you can also pre-calculate them yourself using the [instructions here](https://github.com/BuildTheEarth/terraplusplus/wiki/Calculate-coords)
+Steepest ridge/tallest cliff in the world, slightly away from the ridge.
+
+    /tpll 35.2377093 74.5887746
+
+### [📍][challenger deep] Challenger Deep, Philippine Sea, Pacific Ocean
+
+The deepest point on Earth.
+
+    /tpll 17.7499897 142.4998476
+
+### [📍][san juanito] San Juanito, Meta Department, Colombia
+
+A small village next to the Guadalupe River valley.
+
+    /tpll 4.458439 -73.6771513
+
+### [📍][lake komsomolskoye] Lake Komsomolskoye, Chukotka, Russia
+
+A lake on the left-hand side of the Earth projection. Good place to easily get to a solid cliff down to 0 if you go to -18000000.
+
+    /tpll 66.9479183 -179.665007
+
+<!-- References -->
+
+[half dome]: https://google.com/maps/place/Half+Dome/
+[katy freeway]: https://google.com/maps/place/Katy+Freeway/
+[grand canyon]: http://google.com/maps/place/Grand+Canyon+National+Park/
+[mount everest]: https://google.com/maps/place/Mount+Everest/
+[rupal face]: https://google.com/maps/place/Rupal+Face
+[challenger deep]: https://google.com/maps/place/Challenger+Deep/
+[san juanito]: https://google.com/maps/place/San+Juanito,+Meta,+Colombia/
+[lake komsomolskoye]: http://google.com/maps/place/Komsomol'skoye+Ozero/
