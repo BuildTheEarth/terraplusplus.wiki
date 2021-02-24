@@ -69,19 +69,19 @@ Part two: Generating/using your dataset
 If you already know your bounding box coordinates, and they are in the WGS 84 (EPSG:4326) coordinate system, you can skip this step. If they are not in the WGS 84 (EPSG:4326) coordinate system, skip to [Converting the bounds to WGS 84 (EPSG:4326)](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#converting-the-bounds-to-wgs-84-epsg4326). Else continue with the guide.
 #### Finding your dataset bounds
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/bounding_box.png "Finding the bounding box in QGIS")
-- > Note: If you only imported one file, you can simply right click on the layer, click on `Properties...` and take note of the `Extent` under `Information` as seen on the image above. Then you can continue to the step bellow, if the layer CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F.
-There are two ways you can find the bounding box corindates. You can either find the bottom left and top right layer, or you can create a virtual raster.
+- > Note: If you only imported one file, you can simply right-click on the layer, click on `Properties...` and take note of the `Extent` under `Information` as seen on the image above. Then you can continue to the step below if the layer CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F.
+There are two ways you can find the bounding box coordinates. You can either find the bottom left and top right layer, or you can create a virtual raster.
 
 | First method | Second method |
 | --- | --- |
-| First find the leftmost layer. Right click on the layer, and go to `Propreties...`. Take note of `minX` on `Extent` under `Inforamtion` (as seen on the image above). Next find the rightmost layer, and take note of `maxX` via `Propreties...` again. Now find topmost layer and take note of `maxZ`. Lastly, find the bottommost layer and take note of `minZ`. Then you can continue to the step bellow, if the layers CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F. | First go to `Raster/Miscellaneous/Build Virtual Raster...`. Once the dialog opens, under `Input layer`, select all layers (as shown on the image image). Once you've selected all layers, click on the back arrow. Next under `Resolution` select `Highest` and click on the `Run` button bellow. Once the process finishes, close the dialog by clicking on the `Close` button. Lastly right click on the newly created layer (`Virtual`) and click on `Properties...`. Next take note of `minX`, `maxX`, `minZ` and `maxZ` on `Extent` under `Inforamtion`. Now you can continue to the step bellow, if the `Virtual` layer CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F. |
+| First find the leftmost layer. Right-click on the layer, and go to `Properties...`. Take note of `minX` on `Extent` under `Information` (as seen on the image above). Next, find the rightmost layer, and take note of `maxX` via `Properties...` again. Now find the topmost layer and take note of `maxZ`. Lastly, find the bottommost layer and take note of `minZ`. Then you can continue to the step below if the layers CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F. | First, go to `Raster/Miscellaneous/Build Virtual Raster...`. Once the dialog opens, under `Input layer`, select all layers (as shown on the image). Once you've selected all layers, click on the back arrow. Next under `Resolution` select `Highest` and click on the `Run` button below. Once the process finishes, close the dialog by clicking on the `Close` button. Lastly right-click on the newly created layer (`Virtual`) and click on `Properties...`. Next take note of `minX`, `maxX`, `minZ` and `maxZ` on `Extent` under `Information`. Now you can continue to the step below if the `Virtual` layer CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F. |
 
 #### Converting the bounds to WGS 84 (EPSG:4326)
-![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/crs_to_wgs.png "Transforming cordinates using epsg.io")
-- First navigate to the [epsg.io](https://epsg.io/?q=) page
+![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/crs_to_wgs.png "Transforming coordinates using epsg.io")
+- First, navigate to the [epsg.io](https://epsg.io/?q=) page
 - Now search for your coordinate system (ex. Slovenia 1996 / Slovene National Grid)
 - Once you've opened the coordinate system page, click on `Transform`
-- First under `Input coordinates`, input `minX` on the `X` textbox and `minZ` on the `Z` textbox, as shown on the image above
+- First under `Input coordinates`, input `minX` in the `X` textbox and `minZ` in the `Z` textbox, as shown on the image above
 - *Make sure that under `Output coordinates`, `Format` is set to `dec`*
 - Then click on `Transform` and under `Output coordinates` take note of `Longitude` and `Latitude`. The `Longitude` becomes `minX` and `Latitude` becomes `minZ`.
 - Lastly, repeat the process for `maxX` and `maxZ`
