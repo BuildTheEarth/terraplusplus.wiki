@@ -66,7 +66,7 @@ Part two: Generating/using your dataset
 - Once It's finished you can close QGIS
 
 ### E. Dataset bounds
-If you already know your bounding box coordinates, and they are in the WGS 84 (EPSG:4326) coordinate system, you can skip this step. If they are not in the WGS 84 (EPSG:4326) coordinate system, skip to [Converting the bounds to WGS 84 (EPSG:4326)](). Else continue with the guide.
+If you already know your bounding box coordinates, and they are in the WGS 84 (EPSG:4326) coordinate system, you can skip this step. If they are not in the WGS 84 (EPSG:4326) coordinate system, skip to [Converting the bounds to WGS 84 (EPSG:4326)](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#converting-the-bounds-to-wgs-84-epsg4326). Else continue with the guide.
 #### Finding your dataset bounds
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/bounding_box.png "Finding the bounding box in QGIS")
 - > Note: If you only imported one file, you can simply right click on the layer, click on `Properties...` and take note of the `Extent` under `Information` as seen on the image above. Then you can continue to the step bellow, if the layer CRS isn't WGS 84 (EPSG:4326). If it is, you can continue to step F.
