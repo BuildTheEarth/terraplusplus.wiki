@@ -103,7 +103,7 @@ There are two ways you can find the bounding box coordinates. You can either fin
 - As shown in the picture, in step 1, replace `(path to dataset)` with your path to your dataset, for example, `C:/Users/david/Documents/Minecraft/CustomTerrain/Flats`
 - Next to it, as shown in step 2, replace `(zoom level)` with the level of zoom, you rendered your dataset under
 - Then, as shown in step 3, also replace `(zoom level)` with the level of zoom, you rendered your dataset under
-- Finally, paste in the noted `minX`, `minZ`, `maxX` and `maxZ` (from step E) under `bounds` as shown in step 4. **The cooridantes must be in WGS 84 (EPSG:4326)**
+- Finally, paste in the noted `minX`, `minZ`, `maxX` and `maxZ` (from step E) under `bounds` as shown in step 4. **The coordinates must be in WGS 84 (EPSG:4326)**
 - Save the file, open Minecraft, and load the save you've created or create a new world using the **`World Type: Build The Earth`**
 - Once your world loads, navigate to your desired location using the /tpll command and it should load your custom terrain
 
