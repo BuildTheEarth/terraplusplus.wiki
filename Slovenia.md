@@ -27,7 +27,7 @@ Guide
 -----
 
 ### A. QGIS preparation
-- First, download and install the latest version of **QGIS (3.16)** in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
+- First, download and install the latest version of QGIS in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
 - After installing, open it
 - Navigate to `Plugins/Manage And Install Plugins...` in the toolbar
 - In the opened window click on `All` and search for `QMetaTiles`
