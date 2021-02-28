@@ -8,6 +8,7 @@
   - [Individual country guides](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries)
     - [Malta](https://github.com/BuildTheEarth/terraplusplus/wiki/Malta)
     - [Slovenia](https://github.com/BuildTheEarth/terraplusplus/wiki/Slovenia)
+  - [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas)
 - [Creating a new BTE world](https://github.com/BuildTheEarth/terraplusplus/wiki/Creating-a-new-world)
 - [Loading an existing world](https://github.com/BuildTheEarth/terraplusplus/wiki/Loading-existing-world)
 - [Building Troubleshooting](https://github.com/BuildTheEarth/terraplusplus/wiki/Building-Troubleshooting)
