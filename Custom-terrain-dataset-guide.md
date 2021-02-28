@@ -1,7 +1,7 @@
 Custom Terrain from Lidar data/Raster data
 ------------------------------------------
 
-This guide is intended for those who wish to use the custom terrain feature for Terra++ and wish to use lidar/raster data as the data source. Before you continue, check if your country already has a guide [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries).
+This guide is intended for those who wish to use the custom terrain feature for Terra++ and wish to use lidar/raster data as the data source. Before you continue, check if your country already has a guide [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries). Also, be sure to check out [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas) to find out if it is suitable for your purposes.
 
 This guide is split into two parts.
 
