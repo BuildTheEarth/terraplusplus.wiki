@@ -2,6 +2,13 @@
 - [About](https://github.com/BuildTheEarth/terraplusplus/wiki)
 - [Commands](https://github.com/BuildTheEarth/terraplusplus/wiki/Commands)
 - [Build Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Build-Instructions)
+- [Creating a new BTE world](https://github.com/BuildTheEarth/terraplusplus/wiki/Creating-a-new-world)
+- [Loading an existing world](https://github.com/BuildTheEarth/terraplusplus/wiki/Loading-existing-world)
+- [Building Troubleshooting](https://github.com/BuildTheEarth/terraplusplus/wiki/Building-Troubleshooting)
+- [Server Run Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Server-Run-Instructions)
+- [Attribution](https://github.com/BuildTheEarth/terraplusplus/wiki/Attribution)
+
+#### Custom Terrain
 - [Custom terrain dataset guide](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide)
   - [Preparing your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset)
     - [Preparing your Classified LiDAR dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-Classified-LiDAR-dataset)
@@ -9,11 +16,6 @@
     - [Malta](https://github.com/BuildTheEarth/terraplusplus/wiki/Malta)
     - [Slovenia](https://github.com/BuildTheEarth/terraplusplus/wiki/Slovenia)
   - [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas)
-- [Creating a new BTE world](https://github.com/BuildTheEarth/terraplusplus/wiki/Creating-a-new-world)
-- [Loading an existing world](https://github.com/BuildTheEarth/terraplusplus/wiki/Loading-existing-world)
-- [Building Troubleshooting](https://github.com/BuildTheEarth/terraplusplus/wiki/Building-Troubleshooting)
-- [Server Run Instructions](https://github.com/BuildTheEarth/terraplusplus/wiki/Server-Run-Instructions)
-- [Attribution](https://github.com/BuildTheEarth/terraplusplus/wiki/Attribution)
 
 #### Other
 - [Calculate coords](https://github.com/BuildTheEarth/terraplusplus/wiki/Calculate-coords)
