@@ -35,7 +35,7 @@ After testing the various resampling algorithms, I concluded that `near` and `mo
 - Once the script opens navigate to `line:37`
 - Here set `source_folder` to the folder where your raster data is saved. You can use either `\\` or `/` for the path separators
 - Next on the `line:39` change `output_directory` to the folder where you want to save the dataset (in this folder the `zoom` folder will be created). **Note, if you wish to upload the dataset via FTP/SFTP, you don't need to change this**
-- On the `line:40` change `zoom` to the zoom you wish to render the dataset to, ex. 17 or 13...
+- On the `line:40` change `zoom` to the zoom you wish to render the dataset to. To find out the proper zoom level follow the sub-step [Finding out the zoom level](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#finding-out-the-zoom-level) in [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide) and return here
 
 #### D.1 Uploading via FTP/SFTP (optional)
 If you wish to upload the dataset via FTP/SFTP, and not store the dataset locally, follow this sub-section, else skip it.
