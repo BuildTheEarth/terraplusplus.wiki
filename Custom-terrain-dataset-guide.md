@@ -51,12 +51,17 @@ Part two: Generating/using your dataset
 - Make sure the layers are in the right location over the map
 
 ### D. Generating tiles
+#### Finding out the zoom level
+![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/find_zoom.png "SmylerMC BTE Api - Zoom API")
+To find out the proper zoom level for your dataset first find out the latitude and the resolution (ex. 1 meter) of your dataset. For example, you can use the central latitude of your dataset. After you found it, navigate to the [Smyler BTE API](https://smybteapi.thesmyler.fr/webmercator/resolution?latitude=0). Once it opens, replace `latitude=0` in the URL with your latitude, ex. `latitude=-35.2561111` and press `Enter`. Once the page reloads, find the resolution that matches closely to the resolution of your dataset. As you can see from the above image, the resolutions are ordered from 0 to 20. If the resolution of the dataset is for example 1m, we would either choose zoom 16 or 17, like It's is shown in the example above. If we would choose 16 the rendered dataset would be **upscaled**, but if we would choose 17, it would be **downscaled**. For most instances, It's better to choose the former.
+
+#### Using the QMetaTiles plugin
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/generating_tiles.png "QMetaTiles - Generating tiles")
 - Delete the `OpenStreetMap` layer
 - Navigate to `Plugins/QMetaTiles/QMetaTiles`
 - Set the Tileset name and choose the `Output Directory` (ex. Documents\Minecraft\CustomTerrain)
 - Select `Full extent` (Make sure the `OpenStreetMap` layer is deleted)
-- Set the `Minimum` and `Maximum` zoom to 17, or lower depending on the resolution of your data, or if you want the dataset to use less space
+- Set the `Minimum` and `Maximum` zoom to the zoom level you've found out in the above sub-step, just remember that a higher zoom level will use more disk space
 - Disable `Metatiling`
 - Set the `Quality` under Parameters to 100
 - Select `Make lines appear less jagged at the expense of some drawing performance`
@@ -104,7 +109,7 @@ There are two ways you can find the bounding box coordinates. You can either fin
 - Next to it, as shown in step 2, replace `(zoom level)` with the level of zoom, you rendered your dataset under
 - Then, as shown in step 3, also replace `(zoom level)` with the level of zoom, you rendered your dataset under
 - Finally, paste in the noted `minX`, `minZ`, `maxX` and `maxZ` (from step E) under `bounds` as shown in step 4. **The coordinates must be in WGS 84 (EPSG:4326)**
-- Save the file, open Minecraft, and load the save you've created or create a new world using the **`World Type: Build The Earth`**
+- Save the file, open Minecraft, and load the save you've created or create a new world by selecting the **`World Type: Planet Earth`**, clicking on `Customize`, and choosing the `Build The Earth` preset
 - Once your world loads, navigate to your desired location using the /tpll command and it should load your custom terrain
 
 #### Need help or have a question?
