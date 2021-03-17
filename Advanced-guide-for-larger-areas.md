@@ -40,7 +40,7 @@ After testing the various resampling algorithms, I concluded that `near` and `mo
 #### D.1 Uploading via FTP/SFTP (optional)
 If you wish to upload the dataset via FTP/SFTP, and not store the dataset locally, follow this sub-section, else skip it.
 * First set `ftp_upload` on the `line:43` to **True**
-* If you wish to upload via SFTP, change `ftp_s` to **False**. Else keep it at **False**
+* If you wish to upload via SFTP, change `ftp_s` to **True**. Else keep it at **False**
 * Nextly, set `ftp_upload_url` to the URL of your server, ex an IP address (192.168.0.26) or domain (ftp.us.debian.org). **It's essential that you don't include 'ftp://' or 'sftp://', only specify the hostname and no additional path (ex. ftp://192.168.0.26:2121/Dataset/Tiled is wrong)
 * Set `ftp_upload_port` on the `line:46` to your ftp port (by default 21)
 * **This set is very important**. On the `line:48` set `ftp_upload_folder` to the path or folder where you wish to upload the dataset to. In the above example, this would be set to `'Dataset/Tiled'`
