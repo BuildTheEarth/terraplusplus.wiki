@@ -37,7 +37,7 @@ After testing the various resampling algorithms, I concluded that `near` and `mo
 - On the `line:40` change `zoom` to the zoom you wish to render the dataset to. To find out the proper zoom level follow the sub-step [Finding out the zoom level](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#finding-out-the-zoom-level) in [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide) and return here
 
 #### D.1 Uploading via FTP/SFTP (optional)
-If you wish to upload the dataset via FTP/SFTP, and not store the dataset locally, follow this sub-section, else skip it.
+If you wish to upload the dataset via FTP/SFTP, and not store the dataset locally, follow this sub-section, else skip it. The script creates a zip archive named `RenderedDataset.zip` and upload's it via FTP/SFTP.
 * First set `ftp_upload` on the `line:43` to **True**
 * If you wish to upload via SFTP, change `ftp_s` to **True**. Else keep it at **False**
 * Nextly, set `ftp_upload_url` to the URL of your server, ex an IP address (192.168.0.26) or domain (ftp.us.debian.org). **It's essential that you don't include 'ftp://' or 'sftp://', only specify the hostname and no additional path (ex. ftp://192.168.0.26:2121/Dataset/Tiled is wrong)
