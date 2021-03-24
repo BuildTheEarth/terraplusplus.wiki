@@ -12,7 +12,7 @@ The following script also supports uploading the dataset via FTP/SFTP. Also, tak
 
 ### B. Dataset bounds
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/gdalinfo_source.png "gdalinfo Source.vrt")
-The script outputs the dataset extent (in EPSG:3857[Web Mercator]) in the Log Messages (`The dataset bounds are,...`). You can then use this info to follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide) starting at step [E. Dataset bounds](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#e-dataset-bounds). Of course, once you finish with this guide.
+The script outputs the dataset extent (in EPSG:4326[WGS84]) in the Log Messages (`The dataset bounds are,...`). You can then use this info to follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide) starting at step [E. Dataset bounds](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#e-dataset-bounds). Of course, once you finish with this guide.
 
 > Note: This is for those, who've installed gdal and wish to find the dataset extent manually, so follow the next steps, else continue to step C.
 > Note: For those who wish to do this, do this before you run the script for the first time.
