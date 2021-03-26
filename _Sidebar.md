@@ -16,7 +16,7 @@
     - [Malta](https://github.com/BuildTheEarth/terraplusplus/wiki/Malta)
     - [Slovenia](https://github.com/BuildTheEarth/terraplusplus/wiki/Slovenia)
   - [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas)
-##### Usefull side-scripts
+##### Useful side-scripts
   - [Set nodata value for GeoTIFF's (Set transparent parts)](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_no_data_recursive.py)
 
 #### Other
