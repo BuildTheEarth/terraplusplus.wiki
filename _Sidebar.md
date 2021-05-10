@@ -18,6 +18,7 @@
   - [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas)
 ##### Useful or fun side-scripts
   - [Set nodata value for GeoTIFF's (Set transparent parts)](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_no_data_recursive.py)
+  - [Set projection for GeoTIFF's (https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_projection.py)]
   - [Create image from region2d files](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_image_from_regions.py)
 
 #### Other
