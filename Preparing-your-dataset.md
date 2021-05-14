@@ -11,6 +11,8 @@ Depending on your dataset type, you will be using one of the following three scr
  
 Regardless, of which script you choose, all follow the same general procedure. Each script also contains comments if you want to change something, like for which formats should the script scan for For example, in the `convert_dem.py` script, you would change the `line:56`, to the format your dataset uses, that [GDAL](https://gdal.org/drivers/raster/index.html) can open. 
 
+**Again, It's very important that you read the comments before you try to reach out for help.**
+
 Part one: Preparing your dataset
 --------------------------------
 
