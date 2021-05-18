@@ -14,7 +14,6 @@
     - [Preparing your Classified LiDAR dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-Classified-LiDAR-dataset)
   - [Individual country guides](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries)
     - [Malta](https://github.com/BuildTheEarth/terraplusplus/wiki/Malta)
-    - [Slovenia](https://github.com/BuildTheEarth/terraplusplus/wiki/Slovenia)
   - [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas)
 ##### Useful or fun side-scripts
   - [Set nodata value for GeoTIFF's (Set transparent parts)](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_no_data_recursive.py)
