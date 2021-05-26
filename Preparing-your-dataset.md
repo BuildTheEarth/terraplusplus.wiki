@@ -17,8 +17,9 @@ Part one: Preparing your dataset
 --------------------------------
 
 ### A. Software preparation
-- `CloudCompare` : Download and install the latest alpha release of **CloudComapre (2.12.alpha)** from [here](https://www.danielgm.net/cc)
+- `CloudCompare` : Download and install the latest stable release of **CloudComapre (2.11.3)** from [here](https://www.danielgm.net/cc)
 - `QGIS` : Download and install the latest version of **QGIS (3.16)** in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
+- Download [`QCSF_PLUGIN.dll`](https://github.com/DavixDevelop/TerraLidar/raw/master/qCSF/QCSF_PLUGIN.dll) and put it in the plugins folder of CloudCompare. Ex. `C:\Program Files\CloudCompare\plugins`
 
 ### B. Generating dem files
 - Download and place your lidar/source files into a folder (ex. Documents\Minecraft\Source)
