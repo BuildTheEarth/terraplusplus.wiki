@@ -98,7 +98,7 @@ There are two ways you can find the bounding box coordinates. You can either fin
 
 > **It's very essential that your heights folder doesn't contain the old default.json5 or any file with the json5 extension. If it does, you must also delete the .json file and set it up again, by following the steps below**
 
-> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using, like mentioned [here](../Creating-a-new-world)
+> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using, like mentioned [here](./Creating-a-new-world)
 
 - Download [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json), and move it to `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights)
 - Open `heights.json` in a text editor
