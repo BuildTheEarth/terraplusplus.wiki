@@ -92,15 +92,13 @@ There are two ways you can find the bounding box coordinates. You can either fin
 
 ### F. Using your generated dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/heights_config.png "heights_config.json")
+**For single-player worlds storing the generated dataset locally is fine, but if you plan on using the dataset for a multiplayer world, It's very recommended that you host the generated dataset separately, ex. on Amazon S3, VPS...**
+
 - Download and install Terra++ from [here](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/) or build it yourself from [here](https://github.com/BuildTheEarth/terraplusplus)
 
-> **Note: Recently the mod went through a large improvement, so if you have problems with loading previous saves, contact me on Discord (Scroll down for contact).**
+> **It's very essential that your heights folder doesn't contain the old default.json5 or any file with the json5 extension. If it does, you must also delete the .json file and set it up again, by following the steps below**
 
-> **Note: As the new heights config is different from the old one, it is very important that you recreate your heights config, using the provided [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json) file**
-
-> **It is also very essential that your heights folder doesn't contain the old default.json5 or any file with the json5 extension. If it does, you must also delete the .json file and set it up again, by following the steps below**
-
-> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using the `World Type: Build The Earth`**
+> **Note: If your `.minecraft` folder doesn't contain the `terraplusplus` folder, you must first create the world using, like mentioned [here](../Creating-a-new-world)
 
 - Download [`heights.json`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/heights.json), and move it to `.minecraft\terraplusplus\config\heights` (ex. C:\Users\david\AppData\Roaming\.minecraft\terraplusplus\config\heights)
 - Open `heights.json` in a text editor
