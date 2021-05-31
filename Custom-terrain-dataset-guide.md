@@ -10,6 +10,8 @@ This guide is split into two parts.
 | This guide teaches you how to prepare your dataset, if your dataset is in any other format then `GeoTIFF (.tif)`, for example, if you wish to use LiDAR data. | The second part teaches you, how to generate/use the optimized dataset | 
 | [Link to Part one](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset) | Read bellow |
 
+> **_NOTE:_** At the end of this guide you will create a generated dataset. For single-player worlds storing this generated dataset locally is fine, but if you plan on using the dataset for a multiplayer world, It's very recommended that you host the generated dataset separately, ex. on Amazon S3, VPS...
+
 Part two: Generating/using your dataset
 ---------------------------------------
 
@@ -92,8 +94,6 @@ There are two ways you can find the bounding box coordinates. You can either fin
 
 ### F. Using your generated dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/heights_config.png "heights_config.json")
-**For single-player worlds storing the generated dataset locally is fine, but if you plan on using the dataset for a multiplayer world, It's very recommended that you host the generated dataset separately, ex. on Amazon S3, VPS...**
-
 - Download and install Terra++ from [here](https://jenkins.daporkchop.net/job/BuildTheEarth/job/terraplusplus/job/master/) or build it yourself from [here](https://github.com/BuildTheEarth/terraplusplus)
 
 > **It's very essential that your heights folder doesn't contain the old default.json5 or any file with the json5 extension. If it does, you must also delete the .json file and set it up again, by following the steps below**
