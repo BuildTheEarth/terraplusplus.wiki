@@ -10,7 +10,7 @@ This guide is split into two parts.
 | This guide teaches you how to prepare your dataset, if your dataset is in any other format then `GeoTIFF (.tif)`, for example, if you wish to use LiDAR data. | The second part teaches you, how to generate/use the optimized dataset | 
 | [Link to Part one](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset) | Read bellow |
 
-> **_NOTE:_** At the end of this guide you will create a generated dataset. For single-player worlds storing this generated dataset locally is fine, but if you plan on using the dataset for a multiplayer world, It's very recommended that you host the generated dataset separately, ex. on Amazon S3, VPS...
+> **_NOTE:_** At the end of this guide you will create a generated dataset. If you plan on using the dataset for a multiplayer world, It's very recommended that you host the generated dataset separately, ex. on Amazon S3, VPS... When choosing a host, It's essential that it provides efficient storage space, but things like CPU or RAM specs don't matter.
 
 Part two: Generating/using your dataset
 ---------------------------------------
