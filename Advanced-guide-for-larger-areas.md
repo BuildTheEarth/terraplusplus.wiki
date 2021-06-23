@@ -27,7 +27,7 @@ After testing the various resampling algorithms, I concluded that `near` produce
 ### D Creating the dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/create_dataset.png "Create dataset script")
 #### D.0 [Optional] VSIZIP Version
-If your dataset consists of only one Zipped Raster File (*.zip), you can use the [`create_dataset_vsizip.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_dataset_vsizip.py) script, else skip this sub-section. 
+If your dataset consists of only one Zipped Raster File (*.zip), you can use the [`create_dataset_vsizip.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_dataset_vsizip.py) script. If not, skip this sub-section. **Be warned that using this method takes a considerably longer time, so It's advisable to unzip the file first and use the normal script instead.**
 - Download [`create_dataset_vsizip.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_dataset_vsizip.py)
 - Open QGIS as an administrator (Right-click `Run as administrator on Windows)
 - Next, navigate to `Plugins/Python Console` in the toolbar
