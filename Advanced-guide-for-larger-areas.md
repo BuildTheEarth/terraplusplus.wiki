@@ -22,7 +22,7 @@ The following script also supports uploading the dataset via FTP/SFTP. Also, tak
 ### C. Resampling algorithm's
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/resampling_algorithms.png "Resampling algorithms comparison")
 
-After testing the various resampling algorithms, I concluded that `near` and `mode` produce the most accurate colors. By default, the script uses the `near` resampling algorithm, but you can choose another one if you wish, but be sure to take a careful look at the above image. You can change the algorithm on `line:41` in the script.
+After testing the various resampling algorithms, I concluded that `near` produces the most accurate colors. By default, the script uses the `near` resampling algorithm, but you can choose another one if you wish, but be sure to take a careful look at the above image. You can change the algorithm on `line:41` in the script.
 
 ### D Creating the dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/create_dataset.png "Create dataset script")
