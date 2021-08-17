@@ -25,15 +25,15 @@ Part two: Generating/using your dataset
 
 ### B. Importing your dataset
 > Note: This assumes, your dataset is already in the `GeoTIFF (.tif)` format. If not, go [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset).
-> You can also find a version of the import script that imports all files in a folder, including subfolders [here](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/loadraster_folder_recursive.py).
 
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/import_dem.png "QGIS - Import dem procedure")
 - Next, navigate to `Plugins/Python Console` in the toolbar
 - In the opened bottom panel click on the `Show Editor` button (Script icon)
-- Using the `Open Script...` button open the [`loadraster_folder.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/loadraster_folder.py) file (or [`loadraster_folder_recursive.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/loadraster_folder_recursive.py) if you want to also import files from subdirectories) in QGIS Python Console
+- Using the `Open Script...` button open the [`loadraster_folder.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/loadraster_folder.py) file in QGIS Python Console
 - Double click on `OpenStreetMap` in the left panel (Under 'XYZ Tiles' in the `Browser` panel [View/Panels/Browser])
-- Navigate to the `file_directory` line (line: 65)
+- Navigate to the `file_directory` line (line: 12)
 - Here replace the path with your path to the folder where your .tif files are located
+- If you want to import all files in the folder, including subfolders, set `recursive` (line: 13) to `True`, else continue
 - Save the changes using the `Save` button (Floppy disk icon)
 - Navigate to View/Panels/Log Messages in the toolbar
 - Now, run the script by clicking on the `Run Script` button (green play button)
