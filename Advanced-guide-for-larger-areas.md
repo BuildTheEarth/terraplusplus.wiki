@@ -1,10 +1,17 @@
+### Supported raster formats
+
+| Name | Extension |
+| --- | --- |
+| GeoTIFF | `.tif` |
+| Erdas Imagine | `.img` |
+
 This guide is intended for advanced users who wish to use the custom terrain feature for Terra++, but wish to generate a dataset for a larger area, like a whole country or any big area... The only condition is that your raster data already contains the CRS metadata. You can check this with a tool like `gdalinfo`. 
 
-For example, if you run `gdalinfo dem.tif` (where dem.tif is a file from your raster data) and the output contains 'Coordinate System is:...' then this guide is suitable for you. This assumes that all `.tif` files in your raster data contain CRS metadata. If not, you can set the projection to your raster data with [set_projection.py](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_projection.py) or you can use the regular procedure with QGIS [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide).
+For example, if you run `gdalinfo dem.tif` (where dem.tif is a file from your raster data) and the output contains 'Coordinate System is:...' then this guide is suitable for you. This assumes that all raster files in your raster data contain CRS metadata. If not, you can set the projection to your raster data with [set_projection.py](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_projection.py) or you can use the regular procedure with QGIS [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide).
 
-Another way is with QGIS, by simply dragging one `.tif` file from your raster data into the window. If the imported file is in position and you don't need to manually set the CRS (when you right-click on the layer (on the left side) and select `Set CRS/Set Layer CRS...`, the CRS is already set), then this guide is suitable for you. This also assumes that all `.tif` files in your raster data contain CRS metadata. Again, if not, you can set the projection to your raster data with [set_projection.py](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_projection.py) or you can use the regular procedure with QGIS [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide).
+Another way is with QGIS, by simply dragging one raster file from your raster data into the window. If the imported file is in position and you don't need to manually set the CRS (when you right-click on the layer (on the left side) and select `Set CRS/Set Layer CRS...`, the CRS is already set), then this guide is suitable for you. This also assumes that all raster files in your raster data contain CRS metadata. Again, if not, you can set the projection to your raster data with [set_projection.py](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_projection.py) or you can use the regular procedure with QGIS [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide).
 
-The following script also supports uploading the dataset via FTP/SFTP. Also, take note that the scripts scan's for `.tif` files recursively (all files in the source folder). 
+The following script also supports uploading the dataset via FTP/SFTP. Also, take note that the scripts scan's for supported raster files recursively (all files in the source folder). 
 
 ### A. QGIS & preparation
 - First, download and install the latest release of QGIS in [OSGeo4W](https://qgis.org/en/site/forusers/download.html)
