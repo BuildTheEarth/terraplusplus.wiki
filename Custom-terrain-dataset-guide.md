@@ -3,11 +3,18 @@ Custom Terrain from Lidar data/Raster data
 
 This guide is intended for those who wish to use the custom terrain feature for Terra++ and wish to use lidar/raster data as the data source. Before you continue, check if your country already has a guide [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries). Also, be sure to check out [Advanced guide for larger areas](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas) to find out if it is suitable for your purposes.
 
-This guide is split into two parts.
+### Supported raster formats
+
+| Name | Extension |
+| --- | --- |
+| GeoTIFF | `.tif` |
+| Erdas Imagine | `.img` |
+
+Before you continue, take note that this guide is split into two parts. Follow the  `Part one` (see below) if your dataset is in any other format than the supported raster formats (see above)
 
 | Preparing your dataset | Generating/using your dataset |
 | --- | --- |
-| This guide teaches you how to prepare your dataset, if your dataset is in any other format then `GeoTIFF (.tif)`, for example, if you wish to use LiDAR data. | The second part teaches you, how to generate/use the optimized dataset | 
+| This guide teaches you how to prepare your dataset, if your dataset is in any other format than the supported raster formats (see above), for example, if you wish to use LiDAR data. | The second part teaches you, how to generate/use the optimized dataset | 
 | [Link to Part one](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset) | Read bellow |
 
 > **_NOTE:_** At the end of this guide you will create a generated dataset. If you plan on using the dataset for a multiplayer world, It's very recommended that you host the generated dataset separately, ex. on Amazon S3, VPS... When choosing a host, It's essential that it provides efficient storage space, but things like CPU or RAM specs don't matter.
