@@ -1,4 +1,11 @@
-This guide will teach you, how to prepare your dataset in the suitable `GeoTIFF (.tif)` format. If your dataset is already in the `GeoTIFF (.tif)` format, you can skip to [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide). Before you proceed, check if your country already has a guide [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries). 
+This guide will teach you, how to prepare your dataset in a suitable raster format. If your dataset is already in the following supported raster formats, you can skip to [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide)
+
+| Name | Extension |
+| --- | --- |
+| GeoTIFF | `.tif` |
+| Erdas Imagine | `.img` |
+
+Before you proceed, check if your country already has a guide [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Countries). 
 
 Depending on your dataset type, you will be using one of the following three scripts:
 
