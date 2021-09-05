@@ -94,7 +94,7 @@ There are two ways you can find the bounding box coordinates. You can either fin
 - First, navigate to the [epsg.io](https://epsg.io/?q=) page
 - Now search for your coordinate system (ex. Slovenia 1996 / Slovene National Grid)
 - Once you've opened the coordinate system page, click on `Transform`
-- First under `Input coordinates`, input `minX` in the `X` textbox and `minZ` in the `Z` textbox, as shown on the image above
+- First under `Input coordinates`, input `minX` in the `X` textbox and `minZ` in the `Y` textbox, as shown on the image above
 - *Make sure that under `Output coordinate system`, It's set to `EPSG:4326 WSG 84`*
 - *Make sure that under `Output coordinates`, `Format` is set to `dec`*
 - Then click on `Transform` and under `Output coordinates` take note of `Longitude` and `Latitude`. The `Longitude` becomes `minX` and `Latitude` becomes `minZ`.
