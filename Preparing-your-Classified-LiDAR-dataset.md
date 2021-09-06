@@ -17,7 +17,7 @@ This guide will teach you if your LiDAR data contains classified points, ex. gro
 - If the opened menu contains an entry called `Classification` your LiDAR data contains classified points, and you can continue
 
 #### C: Classification index
-- Keep the dropdown menu open and from the entry bellow `None`, start counting, starting at 0 until you reach the `Classification` entry
+- Keep the dropdown menu open and from the entry below `None`, start counting, starting at 0 until you reach the `Classification` entry
 - In the example shown in the above image, this number would be 5, as shown on the index values on the left of the dropdown
 - Next, click on the entry `Classification` to make it active
 - The reason why we start counting at 0, is because 0 is always the starting index, meaning in the above example `ScanAngleRank` is the starting index
@@ -35,13 +35,13 @@ We can test this out, by sliding the slider start to the middle and leaving the 
 
 ##### Example #2
 ![](https://github.com/DavixDevelop/TerraLidar/blob/master/images/classification_range_example.png "Identifying classification range, second example")
-Let's take another example with a point cloud that has more classifications. As you can see in the above image, the dataset classification table consists of 11 classifications. We only want to extract the ground, so we set the starting value to 2.0 and the ending value to 11.0 which become our minimum and maximum value. As you can see on the 3D View, only two colors are shown (green and blue representing the ground), while the rest, representing other classification are grayed out.
+Let's take another example with a point cloud that has more classifications. As you can see in the above image, the dataset classification table consists of 11 classifications. We only want to extract the ground, so we set the starting value to 2.0 and the ending value to 11.0 which become our minimum and maximum value. As you can see on the 3D View, only two colors are shown (green and blue representing the ground), while the rest, representing other classifications are grayed out.
 
 If you are not sure, to which number set the starting and ending value, you can play around with the slider until only the ground is colored. To navigate around the point cloud, use the scroll wheel to zoom, left-click and holder to rotate, and right-click, hold and move the mouse to move around. Just make sure your minimum and maximum value fall directly on your selected starting and ending interval/break (as shown with the vertical lines under the slider).
 
 #### E: Back to the first part
 - Once you've gathered the classification index, classification minimum, and maximum value, you can continue on with [Part one: Preparing your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Preparing-your-dataset), starting at step B. 
-- The only difference is, that once you open the [`export_dem_classification.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/export_dem_classification.py) script, besides setting up the usual input and output path, you will need to change the variable `min_range` (line:17) value to your classification minimum value, the variable `max_range` (line:18) value to your classification maximum value and the variable `scalar_index` (line:19) value to your classification index.
+- The only difference is, that once you open the [`export_dem_classification.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/export_dem_classification.py) script, besides setting up the usual input and output path, you will need to change the variable `min_range` (line:17) value to your classification minimum value, the variable `max_range` (line:18) value to your classification maximum value and the variable `scalar_index` (line:19) value to your classification index. The script also offers an option to set the projection to the exported dem, by setting the `dem_epsg` (line:22) variable to the desired EPSG code.
 
 #### Need help or have a question?
 You can contact me on Discord, under `davixdevelop#3914`, or you can join us on our [BTE Development Hub](https://discord.gg/NADEYzFQ) on Discord, and ask away under the `#terraplusplus-support` channel.
