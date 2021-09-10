@@ -21,6 +21,7 @@
   - [Create image from region2d files](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_image_from_regions.py)
 
 #### Other
+- [Biome Overriding](https://github.com/BuildTheEarth/terraplusplus/wiki/Biome-Overriding)
 - [Calculate coords](https://github.com/BuildTheEarth/terraplusplus/wiki/Calculate-coords)
 - [Cool locations](https://github.com/BuildTheEarth/terraplusplus/wiki/Cool-locations)
 - [Screenshot Showcase](https://github.com/BuildTheEarth/terraplusplus/wiki/Screenshot-Showcase)
