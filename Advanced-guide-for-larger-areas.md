@@ -5,7 +5,7 @@
 | GeoTIFF | `.tif` |
 | Erdas Imagine | `.img` |
 
-This guide is intended for advanced users who wish to use the custom terrain feature for Terra++, but wish to generate a dataset for one or more larger areas, like a whole country or any big area... The only condition is that the raster data in each source (folder containing an area's raster data) has similar characteristics (ex, same CRS or projection) and that each raster has the CRS metadata defined. You can check this with a tool like `gdalinfo`. 
+This guide is intended for advanced users who wish to use the custom terrain feature for Terra++, but wish to generate a dataset for one or more larger area, like a whole country or any big area... The only condition is that the raster data in each source (folder containing an area's raster data) has similar characteristics (ex, same CRS or projection) and that each raster has the CRS metadata defined. You can check this with a tool like `gdalinfo`. 
 
 For example, if you run `gdalinfo dem.tif` (where dem.tif is a file from your raster data) and the output contains 'Coordinate System is:...' then this guide is suitable for you. This assumes that all raster files in your raster data contain CRS metadata. If not, you can set the projection to your raster data with [set_projection.py](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_projection.py) or you can use the regular procedure with QGIS [here](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide).
 
