@@ -22,8 +22,10 @@ The following script also supports uploading the dataset via FTP/SFTP. Also, tak
 ### B. Dataset bounds
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/gdalinfo_source.png "gdalinfo Source.vrt")
 
-**The create_dataset script itself creates a 'heightsTemaplte.json` file in the output folder and it outputs the dataset extent (in EPSG:4326[WGS84]) for each `source` in the Log Messages (`The dataset bounds are,...`). You can then use this info to follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide) starting at step [F. Using your generated dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#f-using-your-generated-dataset), once you finish with this guide. 
+The create_dataset script itself creates a `heightsTemplate.json` file in the output folder and it outputs the dataset extent (in EPSG:4326[WGS84]) for each `source` in the Log Messages (`The dataset bounds are,...`). You can then use this info to follow [Part two: Generating/using your dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide) starting at step [F. Using your generated dataset](https://github.com/BuildTheEarth/terraplusplus/wiki/Custom-terrain-dataset-guide#f-using-your-generated-dataset), once you finish with this guide.
 
+> **Note: If you wish to generate the heights config again or get each dataset bounds again after running the `create_dataset.py` script, without re-generating the tiles yet once more, use [`create_heights_config.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_heights_config.py). It uses the same input variables as `create_dataset.py` as described in step [`D. Creating the dataset`](https://github.com/BuildTheEarth/terraplusplus/wiki/Advanced-guide-for-larger-areas#d-creating-the-dataset)** 
+<br>
 If you wish to find the dataset extent manually and you've installed gdal, follow the next steps, else continue to step C. Take note, that if you wish to do this, do the following steps before you run the create_dataset script for the first time.**
 
 - Set `cleanup` on `line:62` to `False` and continue on with step C, but before that read the step below
@@ -35,7 +37,7 @@ If you wish to find the dataset extent manually and you've installed gdal, follo
 
 After testing the various resampling algorithms, I concluded that `near` produces the most accurate colors. By default, the script uses the `near` resampling algorithm, but you can choose another one if you wish, but be sure to take a careful look at the above image. You can change the algorithm on `line:50` in the script.
 
-### D Creating the dataset
+### D. Creating the dataset
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/create_dataset.png "Create dataset script")
 #### D.0 [Optional] VSIZIP Version
 If your dataset consists of only one Zipped Raster File (*.zip), you can use the [`create_dataset_vsizip.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/create_dataset_vsizip.py) script. If not, skip this sub-section. **Be warned that using this method takes a considerably longer time, so It's advisable to unzip the file first and use the normal script instead.**
