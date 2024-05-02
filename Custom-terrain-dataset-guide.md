@@ -48,6 +48,10 @@ Part two: Generating/using your dataset
 - The script outputs the progress into the Log Messages panel
 - Once It's done QGIS will send you a notification
 
+#### B.1 Visible rendered black parts on the imported dataset 
+If your imported dataset contains rendered black parts, meaning an elevation of −32768 meters, your dataset most likely doesn't have the correct NODATA or no NODATA value specified. 
+To check it open `OSGeo4W Shell`, navigate to where your dataset is stored via `cd <your_dataset_path>`, and run `gdalinfo <example_source_raster_file_fullname>`. If the output doesn't contain the `NODATA value` entry or an incorrect value, run [`set_no_data_recursive.py`](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/set_no_data_recursive.py) on your dataset in QGIS Python Console, and rerun the `loadraster_folder.py` script.
+
 ### C. Setting up the project
 ![](https://raw.githubusercontent.com/DavixDevelop/TerraLidar/master/images/setting_up.png "QGIS - Setting up the project")
 - Select all your imported layers in the left and right-click on them
